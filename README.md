@@ -79,13 +79,13 @@ Saya pernah magang sebagai **Programmer** di **SEVEN INC Jogja** dan mengerjakan
 <!-- GANTI_INI: email, portfolio, dan Instagram di bawah masih data demo -->
 
 <p>
-  <a href="mailto:emailkamu@example.com">
+  <a href="mailto:roisalifernanda7@gmail.com">
     <img src="https://img.shields.io/badge/Email-Hubungi_Saya-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
   </a>
-  <a href="https://example.com">
+  <a href="https://aizen-sengoku.pages.dev/">
     <img src="https://img.shields.io/badge/Portfolio-Lihat_Karya-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://instagram.com/username_demo">
+  <a href="https://instagram.com/roisalifernandaa">
     <img src="https://img.shields.io/badge/Instagram-Follow-0d1117?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
   </a>
 </p>
