@@ -37,16 +37,12 @@ Saya pernah magang sebagai **Programmer** di **SEVEN INC Jogja** dan mengerjakan
 **Tools & Design**
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,vite" alt="Git, GitHub, VS Code, Postman, NPM, Vite" />
-  <br />
-  <img src="https://img.shields.io/badge/FigCraft-0d1117?style=for-the-badge" alt="FigCraft" />
 </p>
 
 **Deployment**
 <p>
-  <img src="https://skillicons.dev/icons?i=vercel,netlify,cloudflare" alt="Vercel, Netlify, Cloudflare" />
-  <br />
-  <img src="https://img.shields.io/badge/Render-0d1117?style=for-the-badge&logo=render&logoColor=white" alt="Render" />
-  <img src="https://img.shields.io/badge/Railway-0d1117?style=for-the-badge&logo=railway&logoColor=white" alt="Railway" />
+  <img src="https://skillicons.dev/icons?i=vercel,cloudflare" height="48" alt="Vercel, Cloudflare" />
+  <img src="./assets/render.svg" width="48" height="48" alt="Render" />
 </p>
 
 ---
@@ -74,6 +70,19 @@ Saya pernah magang sebagai **Programmer** di **SEVEN INC Jogja** dan mengerjakan
 
 ---
 
+### GitHub Stats
+
+<p>
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=roisalifernanda&layout=compact&bg_color=0d1117&border_color=30363d&title_color=fbbf24&text_color=c9d1d9&icon_color=f59e0b&ring_color=f59e0b&border_radius=6" alt="Most Used Languages" />
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/roisalifernanda/roisalifernanda/output/github-contribution-grid-snake-dark.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/roisalifernanda/roisalifernanda/output/github-contribution-grid-snake.svg" alt="Animasi ular kontribusi" />
+</picture>
+
+---
+
 ### Reach Me
 
 <!-- GANTI_INI: email, portfolio, dan Instagram di bawah masih data demo -->
@@ -83,7 +92,7 @@ Saya pernah magang sebagai **Programmer** di **SEVEN INC Jogja** dan mengerjakan
     <img src="https://img.shields.io/badge/Email-Hubungi_Saya-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
   </a>
   <a href="https://aizen-sengoku.pages.dev/">
-    <img src="https://img.shields.io/badge/Portfolio-Lihat_Karya-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-Lihat_Karya-0d1117?style=for-the-badge&logo=googlechrome&logoColor=4285F4" alt="Portfolio" />
   </a>
   <a href="https://instagram.com/roisalifernandaa">
     <img src="https://img.shields.io/badge/Instagram-Follow-0d1117?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
