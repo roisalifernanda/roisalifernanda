@@ -72,8 +72,8 @@ Saya pernah magang sebagai **Programmer** di **SEVEN INC Jogja** dan mengerjakan
 
 ### GitHub Stats
 
-<p>
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=roisalifernanda&layout=compact&bg_color=0d1117&border_color=30363d&title_color=fbbf24&text_color=c9d1d9&icon_color=f59e0b&ring_color=f59e0b&border_radius=6" alt="Most Used Languages" />
+<p align="center">
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=roisalifernanda&layout=compact&bg_color=ffffff&border_color=d0d7de&title_color=0969da&text_color=1f2328&icon_color=0969da&ring_color=0969da&border_radius=6" alt="Most Used Languages" />
 </p>
 
 <picture>
