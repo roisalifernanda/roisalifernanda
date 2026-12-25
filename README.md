@@ -36,7 +36,7 @@ Saya senang membangun aplikasi web yang rapi, mudah digunakan, dan bermanfaat, m
 
 ## Projects
 
-| Proyek | Deskripsi | Tech | Link |
+| Project | Description | Tech | Link |
 | :--- | :--- | :--- | :--- |
 | **Seven Inc: Company Profile & E-Recruitment** | Lowongan kerja, lamaran online dengan upload CV, cek status, dan dashboard admin. Sebagian halaman company profile masih statis. | React 19, Laravel 12, MySQL, JWT, Tailwind CSS | [Repo](https://github.com/brekele28/Seven-Inc) |
 | **Anggrek Laundry** | Website company profile usaha laundry keluarga dengan estimasi harga, galeri, peta, dan tombol WhatsApp. | React 19, Vite, Tailwind CSS | [Repo](https://github.com/roisalifernanda/anggrek_laundry) |
@@ -44,13 +44,13 @@ Saya senang membangun aplikasi web yang rapi, mudah digunakan, dan bermanfaat, m
 
 ## Experience
 
-| Periode | Posisi | Perusahaan | Kontribusi |
+| Period | Position | Company | Contribution |
 | :--- | :--- | :--- | :--- |
 | 21 Jul 2025 – 21 Sep 2025 | Fullstack Developer (Magang) | Seven Inc | Mengembangkan sistem Company Profile & E-Recruitment secara mandiri, dari tampilan, REST API, sampai dashboard admin. |
 
 ## Education
 
-| Kampus | Program Studi | Gelar |
+| University | Study Program | Degree |
 | :--- | :--- | :--- |
 | Universitas Jenderal Achmad Yani Yogyakarta | S-1 Sistem Informasi | Sarjana Komputer (S.Kom) |
 
@@ -70,7 +70,7 @@ Saya senang membangun aplikasi web yang rapi, mudah digunakan, dan bermanfaat, m
 
 </div>
 
-## Reach Me
+## Contact Me
 
 [![Email](https://img.shields.io/badge/Email-roisalifernanda7@gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:roisalifernanda7@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?logo=whatsapp&logoColor=white)](https://wa.me/6281258612071)
@@ -80,7 +80,7 @@ Saya senang membangun aplikasi web yang rapi, mudah digunakan, dan bermanfaat, m
 ## More About Me
 
 <details>
-<summary><strong>Daily Tools &amp; Setup</strong></summary>
+<summary><strong>Daily Work Tools</strong></summary>
 
 - Sistem operasi: Windows 11
 - Editor: VS Code dan Antigravity IDE
@@ -91,9 +91,9 @@ Saya senang membangun aplikasi web yang rapi, mudah digunakan, dan bermanfaat, m
 </details>
 
 <details>
-<summary><strong>How to Reach Me</strong></summary>
+<summary><strong>How to Contact Me</strong></summary>
 
-Silakan hubungi saya lewat email atau WhatsApp di bagian **Reach Me** untuk membahas lowongan, proyek, atau kolaborasi.
+Silakan hubungi saya lewat email atau WhatsApp di bagian **Contact Me** untuk membahas lowongan, proyek, atau kolaborasi.
 
 </details>
 
