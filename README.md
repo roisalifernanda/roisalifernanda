@@ -99,15 +99,6 @@ Kirim email atau pesan WhatsApp lewat tautan di bagian Reach Me untuk diskusi ke
 ## Lebih Lanjut Tentang Saya
 
 <details>
-<summary><strong>Minat dan Fokus Saat Ini</strong></summary>
-
-- Pengembangan web Full-Stack (Frontend dan Backend)
-- Membangun tampilan yang rapi dan nyaman di HP maupun laptop
-- Membuat REST API dan mengelola database
-
-</details>
-
-<details>
 <summary><strong>Peralatan Kerja Sehari-hari</strong></summary>
 
 - Sistem operasi: Windows 11
@@ -115,15 +106,6 @@ Kirim email atau pesan WhatsApp lewat tautan di bagian Reach Me untuk diskusi ke
 - Desain: FigCraft
 - Pengujian API: Postman
 - Kontrol versi: Git dan GitHub
-
-</details>
-
-<details>
-<summary><strong>Peluang yang Saya Cari</strong></summary>
-
-- Posisi Junior Full-Stack, Frontend, atau Backend Web Developer
-- Kesempatan magang
-- Proyek freelance pembuatan website
 
 </details>
 
