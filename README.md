@@ -34,7 +34,7 @@ Saya senang membangun aplikasi web yang rapi, mudah digunakan, dan bermanfaat, m
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,vercel,netlify,cloudflare&theme=light" alt="Git, GitHub, VS Code, Postman, NPM, Vercel, Netlify, Cloudflare" />
 
-## Proyek
+## Projects
 
 | Proyek | Deskripsi | Tech | Link |
 | :--- | :--- | :--- | :--- |
@@ -42,13 +42,13 @@ Saya senang membangun aplikasi web yang rapi, mudah digunakan, dan bermanfaat, m
 | **Anggrek Laundry** | Website company profile usaha laundry keluarga dengan estimasi harga, galeri, peta, dan tombol WhatsApp. | React 19, Vite, Tailwind CSS | [Repo](https://github.com/roisalifernanda/anggrek_laundry) |
 | **Patribex** | Aplikasi patungan dan split bill dengan rekap transfer, riwayat, dan cetak PDF. | React 19, Vite, Tailwind CSS, localStorage | Repo menyusul |
 
-## Pengalaman
+## Experience
 
 | Periode | Posisi | Perusahaan | Kontribusi |
 | :--- | :--- | :--- | :--- |
 | 21 Jul 2025 – 21 Sep 2025 | Fullstack Developer (Magang) | Seven Inc | Mengembangkan sistem Company Profile & E-Recruitment secara mandiri, dari tampilan, REST API, sampai dashboard admin. |
 
-## Pendidikan
+## Education
 
 | Kampus | Program Studi | Gelar |
 | :--- | :--- | :--- |
@@ -56,7 +56,7 @@ Saya senang membangun aplikasi web yang rapi, mudah digunakan, dan bermanfaat, m
 
 <div align="center">
 
-## Statistik GitHub
+## GitHub Stats
 
 <p>
   <img height="165" src="https://raw.githubusercontent.com/roisalifernanda/roisalifernanda/main/profile/stats.svg" alt="Statistik GitHub" />
@@ -70,7 +70,7 @@ Saya senang membangun aplikasi web yang rapi, mudah digunakan, dan bermanfaat, m
 
 </div>
 
-## Hubungi Saya
+## Reach Me
 
 [![Email](https://img.shields.io/badge/Email-roisalifernanda7@gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:roisalifernanda7@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?logo=whatsapp&logoColor=white)](https://wa.me/6281258612071)
@@ -80,7 +80,7 @@ Saya senang membangun aplikasi web yang rapi, mudah digunakan, dan bermanfaat, m
 ## More About Me
 
 <details>
-<summary><strong>Peralatan Kerja Sehari-hari</strong></summary>
+<summary><strong>Daily Tools &amp; Setup</strong></summary>
 
 - Sistem operasi: Windows 11
 - Editor: VS Code dan Antigravity IDE
@@ -91,9 +91,9 @@ Saya senang membangun aplikasi web yang rapi, mudah digunakan, dan bermanfaat, m
 </details>
 
 <details>
-<summary><strong>Cara Menghubungi Saya</strong></summary>
+<summary><strong>How to Reach Me</strong></summary>
 
-Silakan hubungi saya lewat email atau WhatsApp di bagian **Hubungi Saya** untuk membahas lowongan, proyek, atau kolaborasi.
+Silakan hubungi saya lewat email atau WhatsApp di bagian **Reach Me** untuk membahas lowongan, proyek, atau kolaborasi.
 
 </details>
 
