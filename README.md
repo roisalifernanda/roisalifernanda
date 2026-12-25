@@ -1,100 +1,76 @@
-<!-- HERO -->
 <p align="center">
-  <img src="./assets/hero-card.svg" width="100%" alt="Rois Ali Fernanda, Fullstack Web Developer" />
+  <img src="./assets/hero-card.svg" width="100%" alt="Rois Ali Fernanda - Fullstack Developer" />
 </p>
 
-### About Me
+## About Me
 
-Halo, saya **Rois Ali Fernanda**, **Fullstack Web Developer** dengan latar belakang **S-1 Sistem Informasi** di Universitas Jenderal Achmad Yani Yogyakarta.
+Halo, saya **Rois Ali Fernanda**, Fullstack Developer (React.js + Laravel) dan lulusan S-1 Sistem Informasi.
 
-Saya membangun website dari sisi tampilan (frontend) sampai sisi server dan database (backend). Saya suka mengubah masalah sehari-hari, seperti jadwal piket, booking lapangan, dan patungan, menjadi aplikasi yang mudah dipakai.
-
-Saya pernah magang sebagai **Programmer** di **SEVEN INC Jogja** dan mengerjakan website company profile perusahaan.
+Saya membangun aplikasi web dari tampilan (React, Tailwind CSS) sampai REST API dan database (Laravel, MySQL). Saat magang di Seven Inc, saya mengerjakan sistem Company Profile & E-Recruitment seorang diri.
 
 > [!IMPORTANT]
-> **Terbuka untuk kerja dan kolaborasi**
-> Punya lowongan, proyek website, atau ide yang ingin diwujudkan? Hubungi saya lewat tautan di bagian bawah.
+> Terbuka untuk posisi **Junior Fullstack / Web Developer** dan proyek **freelance**. Kontak ada di bagian bawah.
 
----
-
-### Tech Stack
+## Tech Stack
 
 **Frontend**
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind" alt="HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS" />
-</p>
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite" alt="HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS, Vite" />
 
 **Backend**
-<p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,python,flask" alt="PHP, Laravel, Node.js, Python, Flask" />
-</p>
 
-**Database & Cache**
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,redis" alt="MySQL, Redis" />
-</p>
+<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,python,flask" alt="PHP, Laravel, Node.js, Python, Flask" />
 
-**Tools & Design**
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,vite" alt="Git, GitHub, VS Code, Postman, NPM, Vite" />
-</p>
+**Database**
 
-**Deployment**
-<p>
-  <img src="https://skillicons.dev/icons?i=vercel,cloudflare" height="48" alt="Vercel, Cloudflare" />
-  <img src="./assets/render.svg" width="48" height="48" alt="Render" />
-</p>
+<img src="https://skillicons.dev/icons?i=mysql,redis" alt="MySQL, Redis" />
 
----
+**Tools & Deployment**
 
-### Featured Projects
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,vercel,netlify,cloudflare" alt="Git, GitHub, VS Code, Postman, NPM, Vercel, Netlify, Cloudflare" />
 
-<!-- GANTI_INI: ganti semua https://example.com dengan link asli proyekmu -->
+Lainnya: FigCraft, Render, Railway
 
-| Project | Description | Tech | Link |
+## Proyek
+
+| Proyek | Deskripsi | Tech | Link |
 | :--- | :--- | :--- | :--- |
-| **Betang Arena** | Booking lapangan mini soccer dengan cek slot dan pembayaran Midtrans (sandbox/mode uji). | `React, Tailwind, Laravel, MySQL` | [Demo](https://example.com) |
-| **CineraFind** | Pencarian film favorit yang terhubung dengan API TMDB. | `Laravel, MySQL, TMDB API` | [Demo](https://example.com) |
-| **Piketin** | Jadwal dan riwayat piket kelas supaya giliran siswa transparan. | `React, Tailwind, Laravel, MySQL` | [Code](https://github.com/roisalifernanda/piketin) |
-| **Patribex** | Hitung patungan tanpa ribet. | `React` | [Demo](https://example.com) |
-| **Anggrek Laundry** | Informasi layanan laundry dengan tombol langsung ke WhatsApp. | `React, Vite, Tailwind` | [Code](https://github.com/roisalifernanda/anggrek_laundry) |
+| **Seven Inc: Company Profile & E-Recruitment** | Lowongan kerja, lamaran online dengan upload CV, cek status, dan dashboard admin. Sebagian halaman company profile masih statis. | React 19, Laravel 12, MySQL, JWT, Tailwind CSS | [Repo](https://github.com/brekele28/Seven-Inc) |
+| **Anggrek Laundry** | Website company profile usaha laundry keluarga: kalkulator estimasi harga, FAQ, galeri, peta, tombol WhatsApp. | React 19, Vite, Tailwind CSS | [Demo](https://anggrek-laundry.vercel.app/) · [Repo](https://github.com/roisalifernanda/anggrek_laundry) |
+| **Patribex** | Aplikasi patungan dan split bill: bagi rata atau sesuai porsi, rekap transfer, riwayat, cetak PDF. | React 19, Vite, Tailwind CSS, localStorage | Repo menyusul |
 
----
+## Pengalaman
 
-### Experience & Education
+**Fullstack Developer (Magang)** di **Seven Inc**
+21 Juli 2025 – 21 September 2025
 
-| Bidang | Posisi / Program | Tempat | Keterangan |
-| :--- | :--- | :--- | :--- |
-| Magang (21 Juli - 21 September 2025) | **Programmer** | SEVEN INC Jogja | Membuat website company profile Seven Inc. |
-| Pendidikan | **S-1 Sistem Informasi (S.Kom.)** | Universitas Jenderal Achmad Yani Yogyakarta | Program Sarjana Komputer. |
+- Mengembangkan sistem Company Profile & E-Recruitment sendirian, frontend dan backend.
+- Membangun frontend React 19 dan REST API Laravel 12 dengan autentikasi JWT.
+- Membuat fitur lowongan, lamaran online dengan upload CV PDF, dan cek status lamaran.
+- Membuat pengelolaan pelamar untuk admin: jadwal interview, terima/tolak, notifikasi WhatsApp, arsip, laporan cetak, dan dashboard.
 
----
+## Pendidikan
 
-### GitHub Stats
+| Kampus | Program Studi | Gelar |
+| :--- | :--- | :--- |
+| Universitas Jenderal Achmad Yani Yogyakarta | S-1 Sistem Informasi | Sarjana Komputer (S.Kom) |
 
-<p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=roisalifernanda&layout=compact&bg_color=ffffff&border_color=d0d7de&title_color=0969da&text_color=1f2328&icon_color=0969da&ring_color=0969da&border_radius=6" alt="Most Used Languages" />
-</p>
+<div align="center">
+
+## GitHub Stats
+
+<img height="165" src="./profile/stats.svg" alt="GitHub Stats" />
+<img height="165" src="./profile/top-langs.svg" alt="Bahasa yang paling sering dipakai" />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/roisalifernanda/roisalifernanda/output/github-contribution-grid-snake-dark.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/roisalifernanda/roisalifernanda/output/github-contribution-grid-snake.svg" alt="Animasi ular kontribusi" />
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
+  <img src="./profile/snake.svg" alt="Animasi ular kontribusi" />
 </picture>
 
----
+</div>
 
-### Reach Me
+## Kontak
 
-<!-- GANTI_INI: email, portfolio, dan Instagram di bawah masih data demo -->
-
-<p>
-  <a href="mailto:roisalifernanda7@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Hubungi_Saya-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
-  </a>
-  <a href="https://aizen-sengoku.pages.dev/">
-    <img src="https://img.shields.io/badge/Portfolio-Lihat_Karya-0d1117?style=for-the-badge&logo=googlechrome&logoColor=4285F4" alt="Portfolio" />
-  </a>
-  <a href="https://instagram.com/roisalifernandaa">
-    <img src="https://img.shields.io/badge/Instagram-Follow-0d1117?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
-  </a>
-</p>
+[![Email](https://img.shields.io/badge/Email-contoh%40email.com-EA4335?logo=gmail&logoColor=white)](mailto:contoh@email.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-contoh.com-000000?logo=vercel&logoColor=white)](https://contoh.com)
+[![Instagram](https://img.shields.io/badge/Instagram-username__kamu-E4405F?logo=instagram&logoColor=white)](https://instagram.com/username_kamu)
