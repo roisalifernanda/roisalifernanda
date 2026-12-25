@@ -34,14 +34,12 @@ Saya senang membangun aplikasi web yang rapi, mudah digunakan, dan bermanfaat, m
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,vercel,netlify,cloudflare&theme=light" alt="Git, GitHub, VS Code, Postman, NPM, Vercel, Netlify, Cloudflare" />
 
-Lainnya: FigCraft, Render, Railway
-
 ## Proyek
 
 | Proyek | Deskripsi | Tech | Link |
 | :--- | :--- | :--- | :--- |
 | **Seven Inc: Company Profile & E-Recruitment** | Lowongan kerja, lamaran online dengan upload CV, cek status, dan dashboard admin. Sebagian halaman company profile masih statis. | React 19, Laravel 12, MySQL, JWT, Tailwind CSS | [Repo](https://github.com/brekele28/Seven-Inc) |
-| **Anggrek Laundry** | Website company profile usaha laundry keluarga dengan estimasi harga, galeri, peta, dan tombol WhatsApp. | React 19, Vite, Tailwind CSS | [Demo](https://anggrek-laundry.vercel.app/) · [Repo](https://github.com/roisalifernanda/anggrek_laundry) |
+| **Anggrek Laundry** | Website company profile usaha laundry keluarga dengan estimasi harga, galeri, peta, dan tombol WhatsApp. | React 19, Vite, Tailwind CSS | [Repo](https://github.com/roisalifernanda/anggrek_laundry) |
 | **Patribex** | Aplikasi patungan dan split bill dengan rekap transfer, riwayat, dan cetak PDF. | React 19, Vite, Tailwind CSS, localStorage | Repo menyusul |
 
 ## Pengalaman
@@ -74,10 +72,10 @@ Lainnya: FigCraft, Render, Railway
 
 ## Hubungi Saya
 
-[![Email](https://img.shields.io/badge/Email-contoh%40email.com-EA4335?logo=gmail&logoColor=white)](mailto:contoh@email.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?logo=whatsapp&logoColor=white)](https://wa.me/6281234567890)
-[![Portofolio](https://img.shields.io/badge/Portofolio-contoh.com-000000?logo=vercel&logoColor=white)](https://contoh.com)
-[![Instagram](https://img.shields.io/badge/Instagram-username__kamu-E4405F?logo=instagram&logoColor=white)](https://instagram.com/username_kamu)
+[![Email](https://img.shields.io/badge/Email-contoh%40email.com-EA4335?logo=gmail&logoColor=white)](mailto:roisalifernanda7@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?logo=whatsapp&logoColor=white)](https://wa.me/6281258612071)
+[![Portofolio](https://img.shields.io/badge/Portofolio-contoh.com-000000?logo=vercel&logoColor=white)](https://aizen-sengoku.pages.dev/)
+[![Instagram](https://img.shields.io/badge/Instagram-username__kamu-E4405F?logo=instagram&logoColor=white)](https://instagram.com/roisalifernandaa)
 
 ## More About Me
 
@@ -107,5 +105,5 @@ Terus belajar, terus membangun, satu baris kode setiap hari.
 
 <!-- FOOTER BANNER -->
 <p align="center">
-  <img src="https://mdstudio-by-fizzdev.vercel.app/api/banner?type=waving&section=footer&gradMid=78350f&gradEnd=f59e0b&height=100" width="100%" alt="" />
+  <img src="./assets/banner-footer.svg" width="100%" alt="" />
 </p>
