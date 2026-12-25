@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=F59E0B&center=true&vCenter=true&width=520&lines=Full-Stack+Web+Developer;Building+Web+Applications;Always+Learning+%26+Improving" alt="Full-Stack Web Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=F59E0B&center=true&vCenter=true&width=600&lines=Pengembang+Web+Full-Stack;Membangun+Aplikasi+Web+dengan+React+%26+Laravel;Lulusan+S-1+Sistem+Informasi;Terbuka+untuk+Peluang+Kerja+%26+Magang;Terus+Belajar+dan+Berkembang" alt="Pengembang Web Full-Stack" />
 </p>
 
 ## About Me
