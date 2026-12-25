@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="100" viewBox="0 0 854 100" role="img" aria-label="MdStudio Banner">
+  <defs>
+    <linearGradient id="bGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="50%" stop-color="#78350f"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .b-txt{font-family:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:42px;font-weight:700;letter-spacing:-0.02em}
+    .b-desc{font-family:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:500}
+    
+  </style>
+  <g transform="translate(0,100) scale(1,-1)">
+    <path d="M0 0 L0 60 Q214 82 427 66 T854 78 L854 0 Z" fill="url(#bGrad)" opacity="0.48">
+      <animate attributeName="d" dur="14s" repeatCount="indefinite" keyTimes="0;0.333;0.667;1" calcMode="spline" keySplines="0.25 0 0.25 1;0.25 0 0.25 1;0.25 0 0.25 1" values="M0 0 L0 60 Q214 82 427 66 T854 78 L854 0 Z;M0 0 L0 74 Q214 80 427 70 T854 64 L854 0 Z;M0 0 L0 84 Q214 66 427 82 T854 66 L854 0 Z;M0 0 L0 60 Q214 82 427 66 T854 78 L854 0 Z"/>
+    </path>
+    <path d="M0 0 L0 68 Q214 92 427 76 T854 82 L854 0 Z" fill="url(#bGrad)" opacity="0.82">
+      <animate attributeName="d" dur="16s" begin="-7s" repeatCount="indefinite" keyTimes="0;0.333;0.667;1" calcMode="spline" keySplines="0.25 0 0.25 1;0.25 0 0.25 1;0.25 0 0.25 1" values="M0 0 L0 68 Q214 92 427 76 T854 82 L854 0 Z;M0 0 L0 76 Q214 62 427 64 T854 72 L854 0 Z;M0 0 L0 72 Q214 64 427 78 T854 86 L854 0 Z;M0 0 L0 68 Q214 92 427 76 T854 82 L854 0 Z"/>
+    </path>
+    <path d="M0 68 Q214 92 427 76 T854 82" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1.5">
+      <animate attributeName="d" dur="16s" begin="-7s" repeatCount="indefinite" keyTimes="0;0.333;0.667;1" calcMode="spline" keySplines="0.25 0 0.25 1;0.25 0 0.25 1;0.25 0 0.25 1" values="M0 68 Q214 92 427 76 T854 82;M0 76 Q214 62 427 64 T854 72;M0 72 Q214 64 427 78 T854 86;M0 68 Q214 92 427 76 T854 82"/>
+    </path>
+  </g>
+</svg>
