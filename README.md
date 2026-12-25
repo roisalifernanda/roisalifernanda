@@ -75,10 +75,10 @@ Kirim email atau pesan WhatsApp lewat tautan di bagian Reach Me untuk diskusi ke
 
 <div align="center">
 
-## GitHub Stats
+## Statistik GitHub
 
 <p>
-  <img height="165" src="https://raw.githubusercontent.com/roisalifernanda/roisalifernanda/main/profile/stats.svg" alt="GitHub Stats" />
+  <img height="165" src="https://raw.githubusercontent.com/roisalifernanda/roisalifernanda/main/profile/stats.svg" alt="Statistik GitHub" />
   <img height="165" src="https://raw.githubusercontent.com/roisalifernanda/roisalifernanda/main/profile/top-langs.svg" alt="Bahasa yang paling sering dipakai" />
 </p>
 
@@ -89,9 +89,53 @@ Kirim email atau pesan WhatsApp lewat tautan di bagian Reach Me untuk diskusi ke
 
 </div>
 
-## Reach Me
+## Hubungi Saya
 
 [![Email](https://img.shields.io/badge/Email-contoh%40email.com-EA4335?logo=gmail&logoColor=white)](mailto:contoh@email.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?logo=whatsapp&logoColor=white)](https://wa.me/6281234567890)
-[![Portfolio](https://img.shields.io/badge/Portfolio-contoh.com-000000?logo=vercel&logoColor=white)](https://contoh.com)
+[![Portofolio](https://img.shields.io/badge/Portofolio-contoh.com-000000?logo=vercel&logoColor=white)](https://contoh.com)
 [![Instagram](https://img.shields.io/badge/Instagram-username__kamu-E4405F?logo=instagram&logoColor=white)](https://instagram.com/username_kamu)
+
+## Lebih Lanjut Tentang Saya
+
+<details>
+<summary><strong>Minat dan Fokus Saat Ini</strong></summary>
+
+- Pengembangan web Full-Stack (Frontend dan Backend)
+- Membangun tampilan yang rapi dan nyaman di HP maupun laptop
+- Membuat REST API dan mengelola database
+
+</details>
+
+<details>
+<summary><strong>Peralatan Kerja Sehari-hari</strong></summary>
+
+- Sistem operasi: Windows 11
+- Editor: VS Code dan Antigravity IDE
+- Desain: FigCraft
+- Pengujian API: Postman
+- Kontrol versi: Git dan GitHub
+
+</details>
+
+<details>
+<summary><strong>Peluang yang Saya Cari</strong></summary>
+
+- Posisi Junior Full-Stack, Frontend, atau Backend Web Developer
+- Kesempatan magang
+- Proyek freelance pembuatan website
+
+</details>
+
+<details>
+<summary><strong>Cara Menghubungi Saya</strong></summary>
+
+Silakan hubungi saya lewat email atau WhatsApp di bagian **Hubungi Saya** untuk membahas lowongan, proyek, atau kolaborasi.
+
+</details>
+
+---
+
+```text
+Terus belajar, terus membangun, satu baris kode setiap hari.
+```
