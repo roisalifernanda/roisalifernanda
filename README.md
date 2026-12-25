@@ -59,8 +59,10 @@ Lainnya: FigCraft, Render, Railway
 
 ## GitHub Stats
 
-<img height="165" src="./profile/stats.svg" alt="GitHub Stats" />
-<img height="165" src="./profile/top-langs.svg" alt="Bahasa yang paling sering dipakai" />
+<p>
+  <img height="165" src="https://raw.githubusercontent.com/roisalifernanda/roisalifernanda/main/profile/stats.svg" alt="GitHub Stats" />
+  <img height="165" src="https://raw.githubusercontent.com/roisalifernanda/roisalifernanda/main/profile/top-langs.svg" alt="Bahasa yang paling sering dipakai" />
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/roisalifernanda/roisalifernanda/output/github-contribution-grid-snake-dark.svg" />
