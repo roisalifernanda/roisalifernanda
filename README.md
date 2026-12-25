@@ -74,10 +74,10 @@ Lainnya: FigCraft, Render, Railway
 
 ## Hubungi Saya
 
-[![Email](https://img.shields.io/badge/Email-contoh%40email.com-f59e0b?logo=gmail&logoColor=white)](mailto:contoh@email.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-f59e0b?logo=whatsapp&logoColor=white)](https://wa.me/6281234567890)
-[![Portofolio](https://img.shields.io/badge/Portofolio-contoh.com-f59e0b?logo=vercel&logoColor=white)](https://contoh.com)
-[![Instagram](https://img.shields.io/badge/Instagram-username__kamu-f59e0b?logo=instagram&logoColor=white)](https://instagram.com/username_kamu)
+[![Email](https://img.shields.io/badge/Email-contoh%40email.com-EA4335?logo=gmail&logoColor=white)](mailto:contoh@email.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?logo=whatsapp&logoColor=white)](https://wa.me/6281234567890)
+[![Portofolio](https://img.shields.io/badge/Portofolio-contoh.com-000000?logo=vercel&logoColor=white)](https://contoh.com)
+[![Instagram](https://img.shields.io/badge/Instagram-username__kamu-E4405F?logo=instagram&logoColor=white)](https://instagram.com/username_kamu)
 
 ## More About Me
 
