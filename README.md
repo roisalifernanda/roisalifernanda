@@ -63,8 +63,8 @@ Lainnya: FigCraft, Render, Railway
 <img height="165" src="./profile/top-langs.svg" alt="Bahasa yang paling sering dipakai" />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
-  <img src="./profile/snake.svg" alt="Animasi ular kontribusi" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/roisalifernanda/roisalifernanda/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/roisalifernanda/roisalifernanda/output/github-contribution-grid-snake.svg" alt="Animasi ular kontribusi" />
 </picture>
 
 </div>
