@@ -55,24 +55,6 @@ Lainnya: FigCraft, Render, Railway
 | :--- | :--- | :--- |
 | Universitas Jenderal Achmad Yani Yogyakarta | S-1 Sistem Informasi | Sarjana Komputer (S.Kom) |
 
-## More About Me
-
-<details>
-<summary><strong>Tools &amp; Daily Setup</strong></summary>
-
-- Editor: VS Code
-- Design: FigCraft
-- Version Control: Git & GitHub
-
-</details>
-
-<details>
-<summary><strong>How to Reach Me</strong></summary>
-
-Kirim email atau pesan WhatsApp lewat tautan di bagian Reach Me untuk diskusi kerja, proyek, atau kolaborasi.
-
-</details>
-
 <div align="center">
 
 ## Statistik GitHub
@@ -96,7 +78,7 @@ Kirim email atau pesan WhatsApp lewat tautan di bagian Reach Me untuk diskusi ke
 [![Portofolio](https://img.shields.io/badge/Portofolio-contoh.com-000000?logo=vercel&logoColor=white)](https://contoh.com)
 [![Instagram](https://img.shields.io/badge/Instagram-username__kamu-E4405F?logo=instagram&logoColor=white)](https://instagram.com/username_kamu)
 
-## Lebih Lanjut Tentang Saya
+## More About Me
 
 <details>
 <summary><strong>Peralatan Kerja Sehari-hari</strong></summary>
