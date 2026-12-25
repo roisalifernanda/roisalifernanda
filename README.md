@@ -35,13 +35,11 @@ Saya senang membangun aplikasi web yang rapi, mudah digunakan, dan bermanfaat, m
 
 Lainnya: FigCraft, Render, Railway
 
-## Proyek
+## Pendidikan
 
-| Proyek | Deskripsi | Tech | Link |
-| :--- | :--- | :--- | :--- |
-| **Seven Inc: Company Profile & E-Recruitment** | Lowongan kerja, lamaran online dengan upload CV, cek status, dan dashboard admin. Sebagian halaman company profile masih statis. | React 19, Laravel 12, MySQL, JWT, Tailwind CSS | [Repo](https://github.com/brekele28/Seven-Inc) |
-| **Anggrek Laundry** | Website company profile usaha laundry keluarga dengan estimasi harga, galeri, peta, dan tombol WhatsApp. | React 19, Vite, Tailwind CSS | [Demo](https://anggrek-laundry.vercel.app/) · [Repo](https://github.com/roisalifernanda/anggrek_laundry) |
-| **Patribex** | Aplikasi patungan dan split bill dengan rekap transfer, riwayat, dan cetak PDF. | React 19, Vite, Tailwind CSS, localStorage | Repo menyusul |
+| Kampus | Program Studi | Gelar |
+| :--- | :--- | :--- |
+| Universitas Jenderal Achmad Yani Yogyakarta | S-1 Sistem Informasi | Sarjana Komputer (S.Kom) |
 
 ## Pengalaman
 
@@ -49,11 +47,13 @@ Lainnya: FigCraft, Render, Railway
 | :--- | :--- | :--- | :--- |
 | 21 Jul 2025 – 21 Sep 2025 | Fullstack Developer (Magang) | Seven Inc | Mengembangkan sistem Company Profile & E-Recruitment secara mandiri, dari tampilan, REST API, sampai dashboard admin. |
 
-## Pendidikan
+## Proyek
 
-| Kampus | Program Studi | Gelar |
-| :--- | :--- | :--- |
-| Universitas Jenderal Achmad Yani Yogyakarta | S-1 Sistem Informasi | Sarjana Komputer (S.Kom) |
+| Proyek | Deskripsi | Tech | Link |
+| :--- | :--- | :--- | :--- |
+| **Seven Inc: Company Profile & E-Recruitment** | Lowongan kerja, lamaran online dengan upload CV, cek status, dan dashboard admin. Sebagian halaman company profile masih statis. | React 19, Laravel 12, MySQL, JWT, Tailwind CSS | [Repo](https://github.com/brekele28/Seven-Inc) |
+| **Anggrek Laundry** | Website company profile usaha laundry keluarga dengan estimasi harga, galeri, peta, dan tombol WhatsApp. | React 19, Vite, Tailwind CSS | [Demo](https://anggrek-laundry.vercel.app/) · [Repo](https://github.com/roisalifernanda/anggrek_laundry) |
+| **Patribex** | Aplikasi patungan dan split bill dengan rekap transfer, riwayat, dan cetak PDF. | React 19, Vite, Tailwind CSS, localStorage | Repo menyusul |
 
 <div align="center">
 
