@@ -1,9 +1,10 @@
+<!-- HEADER BANNER -->
 <p align="center">
-  <img src="./assets/hero-card.svg" width="100%" alt="Rois Ali Fernanda - Full-Stack Web Developer" />
+  <img src="./assets/banner-header.svg" width="100%" alt="Rois Ali Fernanda - Full-Stack Web Developer" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=B45309&center=true&vCenter=true&width=520&lines=Full-Stack+Web+Developer;Building+Web+Applications;Always+Learning+%26+Improving" alt="Full-Stack Web Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=F59E0B&center=true&vCenter=true&width=520&lines=Full-Stack+Web+Developer;Building+Web+Applications;Always+Learning+%26+Improving" alt="Full-Stack Web Developer" />
 </p>
 
 ## About Me
@@ -35,18 +36,6 @@ Saya senang membangun aplikasi web yang rapi, mudah digunakan, dan bermanfaat, m
 
 Lainnya: FigCraft, Render, Railway
 
-## Pendidikan
-
-| Kampus | Program Studi | Gelar |
-| :--- | :--- | :--- |
-| Universitas Jenderal Achmad Yani Yogyakarta | S-1 Sistem Informasi | Sarjana Komputer (S.Kom) |
-
-## Pengalaman
-
-| Periode | Posisi | Perusahaan | Kontribusi |
-| :--- | :--- | :--- | :--- |
-| 21 Jul 2025 – 21 Sep 2025 | Fullstack Developer (Magang) | Seven Inc | Mengembangkan sistem Company Profile & E-Recruitment secara mandiri, dari tampilan, REST API, sampai dashboard admin. |
-
 ## Proyek
 
 | Proyek | Deskripsi | Tech | Link |
@@ -54,6 +43,18 @@ Lainnya: FigCraft, Render, Railway
 | **Seven Inc: Company Profile & E-Recruitment** | Lowongan kerja, lamaran online dengan upload CV, cek status, dan dashboard admin. Sebagian halaman company profile masih statis. | React 19, Laravel 12, MySQL, JWT, Tailwind CSS | [Repo](https://github.com/brekele28/Seven-Inc) |
 | **Anggrek Laundry** | Website company profile usaha laundry keluarga dengan estimasi harga, galeri, peta, dan tombol WhatsApp. | React 19, Vite, Tailwind CSS | [Demo](https://anggrek-laundry.vercel.app/) · [Repo](https://github.com/roisalifernanda/anggrek_laundry) |
 | **Patribex** | Aplikasi patungan dan split bill dengan rekap transfer, riwayat, dan cetak PDF. | React 19, Vite, Tailwind CSS, localStorage | Repo menyusul |
+
+## Pengalaman
+
+| Periode | Posisi | Perusahaan | Kontribusi |
+| :--- | :--- | :--- | :--- |
+| 21 Jul 2025 – 21 Sep 2025 | Fullstack Developer (Magang) | Seven Inc | Mengembangkan sistem Company Profile & E-Recruitment secara mandiri, dari tampilan, REST API, sampai dashboard admin. |
+
+## Pendidikan
+
+| Kampus | Program Studi | Gelar |
+| :--- | :--- | :--- |
+| Universitas Jenderal Achmad Yani Yogyakarta | S-1 Sistem Informasi | Sarjana Komputer (S.Kom) |
 
 <div align="center">
 
@@ -73,10 +74,10 @@ Lainnya: FigCraft, Render, Railway
 
 ## Hubungi Saya
 
-[![Email](https://img.shields.io/badge/Email-contoh%40email.com-EA4335?logo=gmail&logoColor=white)](mailto:contoh@email.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?logo=whatsapp&logoColor=white)](https://wa.me/6281234567890)
-[![Portofolio](https://img.shields.io/badge/Portofolio-contoh.com-000000?logo=vercel&logoColor=white)](https://contoh.com)
-[![Instagram](https://img.shields.io/badge/Instagram-username__kamu-E4405F?logo=instagram&logoColor=white)](https://instagram.com/username_kamu)
+[![Email](https://img.shields.io/badge/Email-contoh%40email.com-f59e0b?logo=gmail&logoColor=white)](mailto:contoh@email.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-f59e0b?logo=whatsapp&logoColor=white)](https://wa.me/6281234567890)
+[![Portofolio](https://img.shields.io/badge/Portofolio-contoh.com-f59e0b?logo=vercel&logoColor=white)](https://contoh.com)
+[![Instagram](https://img.shields.io/badge/Instagram-username__kamu-f59e0b?logo=instagram&logoColor=white)](https://instagram.com/username_kamu)
 
 ## More About Me
 
@@ -103,3 +104,8 @@ Silakan hubungi saya lewat email atau WhatsApp di bagian **Hubungi Saya** untuk 
 ```text
 Terus belajar, terus membangun, satu baris kode setiap hari.
 ```
+
+<!-- FOOTER BANNER -->
+<p align="center">
+  <img src="https://mdstudio-by-fizzdev.vercel.app/api/banner?type=waving&section=footer&gradMid=78350f&gradEnd=f59e0b&height=100" width="100%" alt="" />
+</p>
