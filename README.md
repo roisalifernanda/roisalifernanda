@@ -74,7 +74,7 @@ Saya senang membangun aplikasi web yang rapi, mudah digunakan, dan bermanfaat, m
 
 [![Email](https://img.shields.io/badge/Email-roisalifernanda7@gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:roisalifernanda7@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?logo=whatsapp&logoColor=white)](https://wa.me/6281258612071)
-[![Portofolio](https://img.shields.io/badge/Portofolio-aizensengoku.com-000000?logo=vercel&logoColor=white)](https://aizen-sengoku.pages.dev/)
+[![Portofolio](https://img.shields.io/badge/Portofolio-aizen--sengoku.pages.dev-000000?logo=vercel&logoColor=white)](https://aizen-sengoku.pages.dev/)
 [![Instagram](https://img.shields.io/badge/Instagram-roisalifernandaa-E4405F?logo=instagram&logoColor=white)](https://instagram.com/roisalifernandaa)
 
 ## More About Me
