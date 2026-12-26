@@ -9,9 +9,7 @@
 
 ## About Me
 
-Halo, saya **Rois Ali Fernanda**, lulusan S-1 Sistem Informasi yang berminat berkarier sebagai **Full-Stack Web Developer**.
-
-Saya senang membangun aplikasi web yang rapi, mudah digunakan, dan bermanfaat, mulai dari tampilan sampai sistem di belakangnya. Saya terbiasa belajar lewat praktik langsung dan siap berkembang bersama tim.
+Halo, saya **Rois Ali Fernanda**, lulusan S-1 Sistem Informasi yang senang membangun aplikasi web dan ingin berkarier sebagai **Full-Stack Web Developer**. Saya suka mengerjakan sebuah ide sampai jadi website yang enak dipakai dan berguna, mulai dari merancang tampilannya hingga menyiapkan sistem dan database di belakangnya. Saat ini saya masih terus belajar teknologi baru lewat proyek pribadi, dan akan senang jika bisa bertukar pikiran serta berkembang bersama tim.
 
 > [!IMPORTANT]
 > Terbuka untuk peluang **kerja**, **magang**, dan proyek **freelance** di bidang pengembangan web.
@@ -50,9 +48,9 @@ Saya senang membangun aplikasi web yang rapi, mudah digunakan, dan bermanfaat, m
 
 ## Education
 
-| University | Study Program | Degree |
-| :--- | :--- | :--- |
-| Universitas Jenderal Achmad Yani Yogyakarta | S-1 Sistem Informasi | Sarjana Komputer (S.Kom) |
+| University | Study Program | Degree | GPA |
+| :--- | :--- | :--- | :--- |
+| Universitas Jenderal Achmad Yani Yogyakarta | S-1 Sistem Informasi | Sarjana Komputer (S.Kom) | 3.59/4.00 |
 
 <div align="center">
 
@@ -73,7 +71,7 @@ Saya senang membangun aplikasi web yang rapi, mudah digunakan, dan bermanfaat, m
 ## Contact Me
 
 [![Email](https://img.shields.io/badge/Email-roisalifernanda7@gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:roisalifernanda7@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?logo=whatsapp&logoColor=white)](https://wa.me/6281258612071)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Hubungi%20Saya-25D366?logo=whatsapp&logoColor=white)](https://wa.me/6281258612071)
 [![Portofolio](https://img.shields.io/badge/Portofolio-aizen--sengoku.pages.dev-000000?logo=vercel&logoColor=white)](https://aizen-sengoku.pages.dev/)
 [![Instagram](https://img.shields.io/badge/Instagram-roisalifernandaa-E4405F?logo=instagram&logoColor=white)](https://instagram.com/roisalifernandaa)
 
