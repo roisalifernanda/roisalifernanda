@@ -9,7 +9,7 @@
 
 ## About Me
 
-Halo, saya **Rois Ali Fernanda**, lulusan S-1 Sistem Informasi yang senang membangun aplikasi web dan ingin berkarier sebagai **Full-Stack Web Developer**. Saya suka mengerjakan sebuah ide sampai jadi website yang enak dipakai dan berguna, mulai dari merancang tampilannya hingga menyiapkan sistem dan database di belakangnya. Saat ini saya masih terus belajar teknologi baru lewat proyek pribadi, dan akan senang jika bisa bertukar pikiran serta berkembang bersama tim.
+Halo, saya **Rois Ali Fernanda**, lulusan S-1 Sistem Informasi yang senang membangun aplikasi web dan ingin berkarier sebagai **FullStack Web Developer**. Saya suka mengerjakan sebuah ide sampai jadi website yang enak dipakai dan berguna, mulai dari merancang tampilannya hingga menyiapkan sistem dan database di belakangnya. Saat ini saya masih terus belajar teknologi baru lewat proyek pribadi, dan akan senang jika bisa bertukar pikiran serta berkembang bersama tim.
 
 > [!IMPORTANT]
 > Terbuka untuk peluang **kerja**, **magang**, dan proyek **freelance** di bidang pengembangan web.
