@@ -36,6 +36,8 @@ Halo, saya **Rois Ali Fernanda**, lulusan S-1 Sistem Informasi yang senang memba
 
 | Project | Description | Tech | Link |
 | :--- | :--- | :--- | :--- |
+| **Betang Arena: Booking Lapangan Minisoccer** | Booking lapangan dengan cek slot, tarif per sesi, pembayaran online (mode uji coba), dan panel admin untuk jadwal serta tarif. | React 19, Laravel 13, MySQL, Midtrans Sandbox, Tailwind CSS | Repo menyusul |
+| **Piketin: Jadwal Piket Kelas** | Jadwal, riwayat piket, dan pengumuman kelas, dengan unduh PDF serta panel admin. | React 19, Laravel 13, MySQL, DomPDF, Tailwind CSS | [Repo](https://github.com/roisalifernanda/piketin) |
 | **Seven Inc: Company Profile & E-Recruitment** | Lowongan kerja, lamaran online dengan upload CV, cek status, dan dashboard admin. Sebagian halaman company profile masih statis. | React 19, Laravel 12, MySQL, JWT, Tailwind CSS | [Repo](https://github.com/brekele28/Seven-Inc) |
 | **Anggrek Laundry** | Website company profile usaha laundry keluarga dengan estimasi harga, galeri, peta, dan tombol WhatsApp. | React 19, Vite, Tailwind CSS | [Repo](https://github.com/roisalifernanda/anggrek_laundry) |
 | **Patribex** | Aplikasi patungan dan split bill dengan rekap transfer, riwayat, dan cetak PDF. | React 19, Vite, Tailwind CSS, localStorage | Repo menyusul |
